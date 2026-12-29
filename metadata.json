@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI",
+  "description": "A clean, Google Pixel-inspired Material 3 Expressive AI assistant featuring chat, smart workflow tools, and full light, dark, and system theme controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
